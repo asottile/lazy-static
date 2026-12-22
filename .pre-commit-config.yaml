@@ -19,7 +19,7 @@ repos:
     rev: v3.19.0
     hooks:
     -   id: reorder-python-imports
-        args: [--py314-plus]
+        args: [--py315-plus]
 -   repo: https://github.com/asottile/add-trailing-comma
     rev: v4.0.0
     hooks:
@@ -28,7 +28,7 @@ repos:
     rev: v3.22.0
     hooks:
     -   id: pyupgrade
-        args: [--py314-plus]
+        args: [--py315-plus]
 -   repo: https://github.com/hhatto/autopep8
     rev: v2.3.2
     hooks:
